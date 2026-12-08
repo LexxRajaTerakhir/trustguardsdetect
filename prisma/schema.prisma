@@ -1,0 +1,331 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ───────────── Enum ─────────────
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum AccountStatus {
+  ACTIVE
+  SUSPENDED
+}
+
+enum RiskLevel {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum Severity {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum IndicatorCategory {
+  URGENCY
+  FINANCIAL_REQUEST
+  CREDENTIAL_THEFT
+  OTP_REQUEST
+  SUSPICIOUS_LINK
+  IMPERSONATION
+  PRIZE_GIVEAWAY
+  SUSPICIOUS_EMPLOYMENT
+}
+
+enum RuleType {
+  KEYWORD
+  REGEX
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum ReportStatus {
+  PENDING
+  UNDER_REVIEW
+  VERIFIED
+  REJECTED
+  CLOSED
+}
+
+// ───────────── Pengguna & Auth.js ─────────────
+
+model User {
+  id            String        @id @default(cuid())
+  name          String        @db.VarChar(80)
+  email         String        @unique @db.VarChar(191)
+  emailVerified DateTime?
+  image         String?       @db.VarChar(500)
+  passwordHash  String?       @db.VarChar(100)
+  role          Role          @default(USER)
+  status        AccountStatus @default(ACTIVE)
+  /// Bila true, metadata hasil analisis (tanpa teks) disimpan otomatis setelah scan.
+  autoSaveScans Boolean       @default(false)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  accounts        Account[]
+  sessions        Session[]
+  scans           ScanHistory[]
+  attempts        ChallengeAttempt[]
+  reports         ScamReport[]        @relation("ReportOwner")
+  reviewedReports ScamReport[]        @relation("ReportReviewer")
+  achievements    UserAchievement[]
+  progress        UserProgress?
+  adminLogs       AdminActivityLog[]
+
+  @@index([role])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// ───────────── Scam Scanner ─────────────
+
+model DetectionRule {
+  id          String            @id @default(cuid())
+  name        String            @unique @db.VarChar(120)
+  category    IndicatorCategory
+  type        RuleType          @default(KEYWORD)
+  /// KEYWORD: satu frasa per baris. REGEX: ekspresi reguler (case-insensitive).
+  pattern     String            @db.Text
+  severity    Severity          @default(MEDIUM)
+  weight      Int               @default(12)
+  explanation String            @db.Text
+  isActive    Boolean           @default(true)
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  indicators ScanIndicator[]
+
+  @@index([isActive, category])
+}
+
+model ScanHistory {
+  id             String    @id @default(cuid())
+  userId         String
+  title          String?   @db.VarChar(120)
+  riskScore      Int
+  riskLevel      RiskLevel
+  textLength     Int
+  indicatorCount Int
+  /// Hanya terisi bila pengguna memberi persetujuan eksplisit; password/OTP sudah disamarkan.
+  originalText   String?   @db.Text
+  rawTextConsent Boolean   @default(false)
+  xpAwarded      Int       @default(0)
+  createdAt      DateTime  @default(now())
+
+  user       User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  indicators ScanIndicator[]
+
+  @@index([userId, createdAt])
+  @@index([userId, riskLevel])
+  @@index([createdAt])
+}
+
+model ScanIndicator {
+  id          String            @id @default(cuid())
+  scanId      String
+  ruleId      String?
+  name        String            @db.VarChar(120)
+  category    IndicatorCategory
+  severity    Severity
+  weight      Int
+  explanation String            @db.Text
+
+  scan ScanHistory    @relation(fields: [scanId], references: [id], onDelete: Cascade)
+  rule DetectionRule? @relation(fields: [ruleId], references: [id], onDelete: SetNull)
+
+  @@index([scanId])
+  @@index([ruleId])
+}
+
+// ───────────── Kategori, Challenge, Laporan ─────────────
+
+model ScamCategory {
+  id          String   @id @default(cuid())
+  slug        String   @unique @db.VarChar(80)
+  name        String   @db.VarChar(100)
+  description String?  @db.VarChar(300)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  reports   ScamReport[]
+  scenarios ChallengeScenario[]
+}
+
+model ChallengeScenario {
+  id          String     @id @default(cuid())
+  title       String     @db.VarChar(150)
+  description String     @db.Text
+  categoryId  String
+  difficulty  Difficulty @default(EASY)
+  explanation String     @db.Text
+  isActive    Boolean    @default(true)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  category ScamCategory       @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  options  ChallengeOption[]
+  attempts ChallengeAttempt[]
+
+  @@index([categoryId])
+  @@index([isActive, difficulty])
+}
+
+model ChallengeOption {
+  id         String  @id @default(cuid())
+  scenarioId String
+  text       String  @db.Text
+  isCorrect  Boolean @default(false)
+  feedback   String? @db.Text
+  position   Int     @default(0)
+
+  scenario ChallengeScenario  @relation(fields: [scenarioId], references: [id], onDelete: Cascade)
+  attempts ChallengeAttempt[]
+
+  @@index([scenarioId, position])
+}
+
+model ChallengeAttempt {
+  id         String   @id @default(cuid())
+  userId     String
+  scenarioId String
+  optionId   String?
+  isCorrect  Boolean
+  xpAwarded  Int      @default(0)
+  createdAt  DateTime @default(now())
+
+  user     User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  scenario ChallengeScenario @relation(fields: [scenarioId], references: [id], onDelete: Cascade)
+  option   ChallengeOption?  @relation(fields: [optionId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([userId, scenarioId])
+  @@index([scenarioId])
+}
+
+model ScamReport {
+  id           String       @id @default(cuid())
+  userId       String
+  categoryId   String
+  title        String       @db.VarChar(150)
+  description  String       @db.Text
+  incidentDate DateTime
+  status       ReportStatus @default(PENDING)
+  adminNote    String?      @db.Text
+  reviewedById String?
+  reviewedAt   DateTime?
+  evidencePath String?      @db.VarChar(200)
+  evidenceName String?      @db.VarChar(200)
+  evidenceMime String?      @db.VarChar(100)
+  evidenceSize Int?
+  xpAwarded    Int          @default(0)
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  user     User         @relation("ReportOwner", fields: [userId], references: [id], onDelete: Cascade)
+  reviewer User?        @relation("ReportReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  category ScamCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+
+  @@index([userId, createdAt])
+  @@index([status, createdAt])
+  @@index([categoryId])
+}
+
+// ───────────── Gamifikasi & Admin ─────────────
+
+model UserProgress {
+  id            String   @id @default(cuid())
+  userId        String   @unique
+  xp            Int      @default(0)
+  level         Int      @default(1)
+  /// { [guideId]: string[] } butir checklist yang sudah dicentang
+  guideProgress Json?
+  /// Daftar guideId yang XP-nya sudah diberikan (satu kali per panduan)
+  guideXpClaimed Json?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model UserAchievement {
+  id         String   @id @default(cuid())
+  userId     String
+  key        String   @db.VarChar(60)
+  unlockedAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, key])
+  @@index([userId, unlockedAt])
+}
+
+model AdminActivityLog {
+  id         String   @id @default(cuid())
+  adminId    String
+  action     String   @db.VarChar(60)
+  targetType String   @db.VarChar(40)
+  targetId   String?  @db.VarChar(191)
+  details    Json?
+  ipAddress  String?  @db.VarChar(64)
+  createdAt  DateTime @default(now())
+
+  admin User @relation(fields: [adminId], references: [id], onDelete: Restrict)
+
+  @@index([adminId, createdAt])
+  @@index([action, createdAt])
+  @@index([createdAt])
+}

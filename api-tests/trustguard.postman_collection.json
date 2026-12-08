@@ -1,0 +1,911 @@
+{
+  "info": {
+    "name": "TrustGuard API Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Tanpa login",
+      "item": [
+        {
+          "name": "Aturan scan ditolak",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 401\", function () { pm.expect(pm.response.code).to.eql(401); });",
+                  "pm.test(\"kode error UNAUTHENTICATED\", function () { pm.expect(pm.response.json().error.code).to.eql(\"UNAUTHENTICATED\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/rules"
+          }
+        },
+        {
+          "name": "Daftar challenge ditolak",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 401\", function () { pm.expect(pm.response.code).to.eql(401); });",
+                  "pm.test(\"kode error UNAUTHENTICATED\", function () { pm.expect(pm.response.json().error.code).to.eql(\"UNAUTHENTICATED\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/challenges"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Registrasi dan login",
+      "item": [
+        {
+          "name": "Register akun uji",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.environment.set(\"email\", \"uji\" + Date.now() + \"@example.com\");",
+                  "pm.environment.set(\"password\", \"RahasiaUji123\");"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 201\", function () { pm.expect(pm.response.code).to.eql(201); });",
+                  "pm.test(\"email sesuai\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.email).to.eql(pm.environment.get(\"email\"));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\":\"Penguji API\",\"email\":\"{{email}}\",\"password\":\"{{password}}\",\"confirmPassword\":\"{{password}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Register email duplikat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 409\", function () { pm.expect(pm.response.code).to.eql(409); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\":\"Penguji API\",\"email\":\"{{email}}\",\"password\":\"{{password}}\",\"confirmPassword\":\"{{password}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Register data tidak valid",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 422\", function () { pm.expect(pm.response.code).to.eql(422); });",
+                  "pm.test(\"kode error VALIDATION_ERROR\", function () { pm.expect(pm.response.json().error.code).to.eql(\"VALIDATION_ERROR\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\":\"x\",\"email\":\"salah\",\"password\":\"123\",\"confirmPassword\":\"456\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Ambil CSRF token",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.environment.set(\"csrfToken\", pm.response.json().csrfToken);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/auth/csrf"
+          }
+        },
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-Auth-Return-Redirect",
+                "value": "1"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/x-www-form-urlencoded"
+              }
+            ],
+            "url": "{{baseUrl}}/api/auth/callback/credentials",
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "csrfToken",
+                  "value": "{{csrfToken}}"
+                },
+                {
+                  "key": "email",
+                  "value": "{{email}}"
+                },
+                {
+                  "key": "password",
+                  "value": "{{password}}"
+                },
+                {
+                  "key": "callbackUrl",
+                  "value": "{{baseUrl}}/dashboard"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cek sesi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"sesi milik akun uji\", function () {",
+                  "  pm.expect(pm.response.json().user.email).to.eql(pm.environment.get(\"email\"));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/auth/session"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Scam scanner",
+      "item": [
+        {
+          "name": "Ambil aturan deteksi",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"aturan tersedia\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.length).to.be.above(0);",
+                  "  pm.environment.set(\"ruleId\", d[0].id);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/rules"
+          }
+        },
+        {
+          "name": "Simpan hasil scan file",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 201\", function () { pm.expect(pm.response.code).to.eql(201); });",
+                  "pm.test(\"skor dihitung server\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.indicatorCount).to.eql(1);",
+                  "  pm.expect(d.riskScore).to.be.above(0);",
+                  "  pm.expect(d.rawTextStored).to.eql(false);",
+                  "  pm.environment.set(\"scanId\", d.id);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/scan",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"title\":\"File: uji.pdf\",\"ruleIds\":[\"{{ruleId}}\"],\"textLength\":120,\"saveRawText\":false}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Teks tanpa persetujuan ditolak",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 422\", function () { pm.expect(pm.response.code).to.eql(422); });",
+                  "pm.test(\"kode error VALIDATION_ERROR\", function () { pm.expect(pm.response.json().error.code).to.eql(\"VALIDATION_ERROR\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/scan",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"ruleIds\":[],\"textLength\":10,\"originalText\":\"rahasia\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Body bukan JSON",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 400\", function () { pm.expect(pm.response.code).to.eql(400); });",
+                  "pm.test(\"kode error INVALID_JSON\", function () { pm.expect(pm.response.json().error.code).to.eql(\"INVALID_JSON\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/scan",
+            "body": {
+              "mode": "raw",
+              "raw": "{bukan json",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Origin asing ditolak",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 403\", function () { pm.expect(pm.response.code).to.eql(403); });",
+                  "pm.test(\"kode error BAD_ORIGIN\", function () { pm.expect(pm.response.json().error.code).to.eql(\"BAD_ORIGIN\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "https://situs-lain.example"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/scan",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"ruleIds\":[],\"textLength\":0}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Riwayat scan",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"memuat hasil tersimpan\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.total).to.be.above(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/history?page=1&pageSize=5"
+          }
+        },
+        {
+          "name": "Detail riwayat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"ID sesuai\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.id).to.eql(pm.environment.get(\"scanId\"));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/history/{{scanId}}"
+          }
+        },
+        {
+          "name": "Hapus riwayat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/history/{{scanId}}"
+          }
+        },
+        {
+          "name": "Riwayat sudah terhapus",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 404\", function () { pm.expect(pm.response.code).to.eql(404); });",
+                  "pm.test(\"kode error NOT_FOUND\", function () { pm.expect(pm.response.json().error.code).to.eql(\"NOT_FOUND\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/history/{{scanId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. URL checker",
+      "item": [
+        {
+          "name": "URL mencurigakan",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"risiko tinggi\", function () {",
+                  "  pm.expect(pm.response.text()).to.include(\"HIGH\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/url-check",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"url\":\"http://klikbca-verifikasi-hadiah.xyz/login\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "URL kosong",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 422\", function () { pm.expect(pm.response.code).to.eql(422); });",
+                  "pm.test(\"kode error VALIDATION_ERROR\", function () { pm.expect(pm.response.json().error.code).to.eql(\"VALIDATION_ERROR\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/url-check",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"url\":\"\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Latihan",
+      "item": [
+        {
+          "name": "Latihan acak 5 soal",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.test(\"lima soal unik\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.scenarios.length).to.eql(5);",
+                  "  pm.expect(new Set(d.scenarios.map(function (s) { return s.id; })).size).to.eql(5);",
+                  "  pm.environment.set(\"scenarioId\", d.scenarios[0].id);",
+                  "  pm.environment.set(\"optionId\", d.scenarios[0].options[0].id);",
+                  "});",
+                  "pm.test(\"kunci jawaban tidak bocor\", function () {",
+                  "  pm.expect(pm.response.text()).to.not.include(\"isCorrect\");",
+                  "  pm.expect(pm.response.text()).to.not.include(\"feedback\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/challenges?random=5"
+          }
+        },
+        {
+          "name": "Parameter random tidak valid",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 422\", function () { pm.expect(pm.response.code).to.eql(422); });",
+                  "pm.test(\"kode error VALIDATION_ERROR\", function () { pm.expect(pm.response.json().error.code).to.eql(\"VALIDATION_ERROR\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/challenges?random=0"
+          }
+        },
+        {
+          "name": "Jawab soal",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 201\", function () { pm.expect(pm.response.code).to.eql(201); });",
+                  "pm.test(\"hasil jawaban\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d).to.have.property(\"isCorrect\");",
+                  "  pm.environment.set(\"correctId\", d.correctOptionId);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/challenges/attempts",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"scenarioId\":\"{{scenarioId}}\",\"optionId\":\"{{optionId}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Jawab dengan pilihan benar",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 201\", function () { pm.expect(pm.response.code).to.eql(201); });",
+                  "pm.test(\"dinilai benar\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.isCorrect).to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/challenges/attempts",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"scenarioId\":\"{{scenarioId}}\",\"optionId\":\"{{correctId}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Ulang jawaban benar tanpa XP",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 201\", function () { pm.expect(pm.response.code).to.eql(201); });",
+                  "pm.test(\"XP tidak bertambah\", function () {",
+                  "  const d = pm.response.json().data;",
+                  "  pm.expect(d.xpAwarded).to.eql(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/challenges/attempts",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"scenarioId\":\"{{scenarioId}}\",\"optionId\":\"{{correctId}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Pilihan bukan milik soal",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 422\", function () { pm.expect(pm.response.code).to.eql(422); });",
+                  "pm.test(\"kode error INVALID_OPTION\", function () { pm.expect(pm.response.json().error.code).to.eql(\"INVALID_OPTION\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/challenges/attempts",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"scenarioId\":\"{{scenarioId}}\",\"optionId\":\"tidakada\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Hak akses dan logout",
+      "item": [
+        {
+          "name": "User biasa ditolak di admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 403\", function () { pm.expect(pm.response.code).to.eql(403); });",
+                  "pm.test(\"kode error FORBIDDEN\", function () { pm.expect(pm.response.json().error.code).to.eql(\"FORBIDDEN\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/admin/users"
+          }
+        },
+        {
+          "name": "CSRF untuk logout",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });",
+                  "pm.environment.set(\"csrfToken\", pm.response.json().csrfToken);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/auth/csrf"
+          }
+        },
+        {
+          "name": "Logout",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 200\", function () { pm.expect(pm.response.code).to.eql(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-Auth-Return-Redirect",
+                "value": "1"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/x-www-form-urlencoded"
+              }
+            ],
+            "url": "{{baseUrl}}/api/auth/signout",
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "csrfToken",
+                  "value": "{{csrfToken}}"
+                },
+                {
+                  "key": "callbackUrl",
+                  "value": "{{baseUrl}}/"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Setelah logout ditolak",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"status 401\", function () { pm.expect(pm.response.code).to.eql(401); });",
+                  "pm.test(\"kode error UNAUTHENTICATED\", function () { pm.expect(pm.response.json().error.code).to.eql(\"UNAUTHENTICATED\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/scan/rules"
+          }
+        }
+      ]
+    }
+  ]
+}

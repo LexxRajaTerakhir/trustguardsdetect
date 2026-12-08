@@ -1,0 +1,759 @@
+Updatecheck<|||>3<|||>1
+DoUsageStatistics<|||>3<|||>1
+UpdatecheckLastrun<|||>1<|||>2026-11-17 10:38:56
+LastUsageStatisticCall<|||>1<|||>2026-11-17 10:39:00
+LastSessions<|||>1<|||>trust
+LastActiveSession<|||>1<|||>trust
+ColWidths_connform.ListSessions<|||>1<|||>163,50,50,50,50,50,10
+ColsVisible_connform.ListSessions<|||>1<|||>0,1,4,6
+ColPositions_connform.ListSessions<|||>1<|||>0,1,2,3,4,5,6
+ColSort_connform.ListSessions<|||>1<|||>0,0
+MainWinMaximized<|||>3<|||>1
+MainWinOnMonitor<|||>3<|||>0
+ColWidths_MainForm.ListDatabases<|||>1<|||>150,80,50,50,50,50,50,50,50,50,120
+ColsVisible_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColPositions_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColSort_MainForm.ListDatabases<|||>1<|||>0,0
+ColWidths_MainForm.ListVariables<|||>1<|||>160,200,316
+ColsVisible_MainForm.ListVariables<|||>1<|||>0,1,2
+ColPositions_MainForm.ListVariables<|||>1<|||>0,1,2
+ColSort_MainForm.ListVariables<|||>1<|||>0,0
+ColWidths_MainForm.ListStatus<|||>1<|||>160,316,100,100
+ColsVisible_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColPositions_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColSort_MainForm.ListStatus<|||>1<|||>0,0
+ColWidths_MainForm.ListProcesses<|||>1<|||>70,80,80,80,80,50,50,188
+ColsVisible_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColPositions_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColSort_MainForm.ListProcesses<|||>1<|||>0,1
+ColWidths_MainForm.ListCommandStats<|||>1<|||>120,100,100,100,256
+ColsVisible_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColPositions_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColSort_MainForm.ListCommandStats<|||>1<|||>1,1
+ColWidths_MainForm.ListTables<|||>1<|||>120,70,70,120,120,70,100,50,70,70,70,70,70,90,120,70,70,70,50
+ColsVisible_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,18
+ColPositions_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18
+ColSort_MainForm.ListTables<|||>1<|||>0,0
+CreateDbCollation<|||>1<|||>utf8mb4_general_ci
+FontSize<|||>3<|||>12
+ColWidths_frmTableEditor.listColumns<|||>1<|||>61,100,166,90,60,65,50,126,130,154,100,100,50,50,50
+ColsVisible_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14
+ColPositions_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14
+ColSort_frmTableEditor.listColumns<|||>1<|||>0,0
+ColWidths_frmTableEditor.treeIndexes<|||>1<|||>234,100,80,120,80
+ColsVisible_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3,4
+ColPositions_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3,4
+ColSort_frmTableEditor.treeIndexes<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listForeignKeys<|||>1<|||>196,80,100,80,80,84
+ColsVisible_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColPositions_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColSort_frmTableEditor.listForeignKeys<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listCheckConstraints<|||>1<|||>200,420
+ColsVisible_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColPositions_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColSort_frmTableEditor.listCheckConstraints<|||>1<|||>-1,0
+querymemoheight<|||>3<|||>337
+SessionManager_WindowLeft<|||>3<|||>1045
+SessionManager_WindowTop<|||>3<|||>11
+sqloutheight<|||>3<|||>294
+FindDialogSearchHistory<|||>1<|||>primary<{{{><}}}>
+FilterPanel<|||>3<|||>0
+PromptSaveFileOnTabClose<|||>3<|||>0
+SQLFile0<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\w5.sql
+SQLFile1<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Backups\query-tab-2026-05-13_10-43-46-760.sql
+SQLFile2<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\week4s.sql
+SQLFile3<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\wek4.sql
+SQLFile4<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\s3.sql
+SQLFile5<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\week3.sql
+SQLFile6<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\basdat.sql
+SQLFile7<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Backups\query-tab-2026-05-05_08-21-30-622.sql
+SQLFile8<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\w3p.sql
+SQLFile9<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\praktikum w3.sql
+SQLFile10<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\week2.sql
+SQLFile11<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\tugas 1.sql
+SQLFile12<|||>1<|||>C:\Users\Alex\Downloads\Codingan\Semester 2\ok.sql
+SQLFile13<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Backups\query-tab-2026-04-22_10-50-29-522.sql
+SQLFile14<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Backups\query-tab-2026-04-15_13-03-07-799.sql
+SQLFile15<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Backups\query-tab-2026-04-15_10-58-08-709.sql
+Servers\basdat\SessionCreated<|||>1<|||>2026-04-15 13:04:25
+Servers\basdat\Host<|||>1<|||>127.0.0.1
+Servers\basdat\WindowsAuth<|||>3<|||>0
+Servers\basdat\CleartextPluginEnabled<|||>3<|||>0
+Servers\basdat\User<|||>1<|||>root
+Servers\basdat\Password<|||>1<|||>6
+Servers\basdat\LoginPrompt<|||>3<|||>0
+Servers\basdat\Port<|||>1<|||>3306
+Servers\basdat\NetType<|||>3<|||>0
+Servers\basdat\Compressed<|||>3<|||>0
+Servers\basdat\LocalTimeZone<|||>3<|||>0
+Servers\basdat\QueryTimeout<|||>3<|||>30
+Servers\basdat\KeepAlive<|||>3<|||>20
+Servers\basdat\FullTableStatus<|||>3<|||>1
+Servers\basdat\Databases<|||>1<|||>
+Servers\basdat\Library<|||>1<|||>libmariadb.dll
+Servers\basdat\Comment<|||>1<|||>
+Servers\basdat\StartupScriptFilename<|||>1<|||>
+Servers\basdat\TreeBackground<|||>3<|||>536870911
+Servers\basdat\SSHtunnelActive<|||>3<|||>0
+Servers\basdat\SshExecutable<|||>1<|||>
+Servers\basdat\SSHtunnelHost<|||>1<|||>
+Servers\basdat\SSHtunnelHostPort<|||>3<|||>22
+Servers\basdat\SSHtunnelUser<|||>1<|||>
+Servers\basdat\SSHtunnelPassword<|||>1<|||>3
+Servers\basdat\SSHtunnelTimeout<|||>3<|||>4
+Servers\basdat\SSHtunnelPrivateKey<|||>1<|||>
+Servers\basdat\SSHtunnelPort<|||>3<|||>3307
+Servers\basdat\SSL_Active<|||>3<|||>0
+Servers\basdat\SSL_Key<|||>1<|||>
+Servers\basdat\SSL_Cert<|||>1<|||>
+Servers\basdat\SSL_CA<|||>1<|||>
+Servers\basdat\SSL_Cipher<|||>1<|||>
+Servers\basdat\SSL_Verification<|||>3<|||>2
+Servers\basdat\IgnoreDatabasePattern<|||>1<|||>
+Servers\basdat\LogFileDdl<|||>3<|||>0
+Servers\basdat\LogFileDml<|||>3<|||>0
+Servers\basdat\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\basdat\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\basdat\ConnectCount<|||>3<|||>3
+Servers\basdat\ServerVersion<|||>3<|||>100432
+Servers\basdat\LastConnect<|||>1<|||>2026-04-22 11:16:31
+Servers\basdat\lastUsedDB<|||>1<|||>tugas
+Servers\basdat\QueryHistory\1<|||>1<|||>2026-04-15 13:05:52||0|CREATE DATABASE tugas;
+Servers\basdat\QueryHistory\2<|||>1<|||>2026-04-15 13:08:28|tugas|0|USE tugas;
+Servers\basdat\QueryHistory\3<|||>1<|||>2026-04-15 13:11:37|tugas|93|CREATE TABLE Dosen (<{{{><}}}>    NIK INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    Nama VARCHAR(100) NOT NULL,<{{{><}}}>    Departemen VARCHAR(100) NOT NULL<{{{><}}}>);<{{{><}}}><{{{><}}}>CREATE TABLE Mahasiswa (<{{{><}}}>    NRP INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    Nama VARCHAR(100) NOT NULL,<{{{><}}}>    Jurusan VARCHAR(100) NOT NULL,<{{{><}}}>    JK ENUM('L', 'P') NOT NULL<{{{><}}}>);<{{{><}}}><{{{><}}}>CREATE TABLE MataKuliah (<{{{><}}}>    IDMK INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    Nama VARCHAR(100) NOT NULL,<{{{><}}}>    SKS INT NOT NULL<{{{><}}}>);<{{{><}}}><{{{><}}}>CREATE TABLE Pengambilan (<{{{><}}}>    IDPengambilan INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    NRP INT,<{{{><}}}>    IDMK INT,<{{{><}}}>    NIK INT,<{{{><}}}>    Periode VARCHAR(100),<{{{><}}}><{{{><}}}>    FOREIGN KEY (NRP) REFERENCES Mahasiswa(NRP),<{{{><}}}>    FOREIGN KEY (IDMK) REFERENCES MataKuliah(IDMK),<{{{><}}}>    FOREIGN KEY (NIK) REFERENCES Dosen(NIK)<{{{><}}}>);
+Servers\basdat\QueryHistory\4<|||>1<|||>2026-04-22 11:17:22|tugas|0|SELECT * FROM dosen;
+Servers\basdat\QueryHistory\5<|||>1<|||>2026-04-22 11:17:30|tugas|0|SELECT * FROM matakuliah;
+Servers\basdat\QueryHistory\6<|||>1<|||>2026-04-22 11:17:35|tugas|0|SELECT * FROM pengambilan;
+Servers\coba\SessionCreated<|||>1<|||>2026-04-15 10:58:12
+Servers\coba\Host<|||>1<|||>127.0.0.1
+Servers\coba\WindowsAuth<|||>3<|||>0
+Servers\coba\CleartextPluginEnabled<|||>3<|||>0
+Servers\coba\User<|||>1<|||>root
+Servers\coba\Password<|||>1<|||>3
+Servers\coba\LoginPrompt<|||>3<|||>0
+Servers\coba\Port<|||>1<|||>3306
+Servers\coba\NetType<|||>3<|||>0
+Servers\coba\Compressed<|||>3<|||>0
+Servers\coba\LocalTimeZone<|||>3<|||>0
+Servers\coba\QueryTimeout<|||>3<|||>30
+Servers\coba\KeepAlive<|||>3<|||>20
+Servers\coba\FullTableStatus<|||>3<|||>1
+Servers\coba\Databases<|||>1<|||>
+Servers\coba\Library<|||>1<|||>libmariadb.dll
+Servers\coba\Comment<|||>1<|||>
+Servers\coba\StartupScriptFilename<|||>1<|||>
+Servers\coba\TreeBackground<|||>3<|||>536870911
+Servers\coba\SSHtunnelActive<|||>3<|||>0
+Servers\coba\SshExecutable<|||>1<|||>
+Servers\coba\SSHtunnelHost<|||>1<|||>
+Servers\coba\SSHtunnelHostPort<|||>3<|||>22
+Servers\coba\SSHtunnelUser<|||>1<|||>
+Servers\coba\SSHtunnelPassword<|||>1<|||>2
+Servers\coba\SSHtunnelTimeout<|||>3<|||>4
+Servers\coba\SSHtunnelPrivateKey<|||>1<|||>
+Servers\coba\SSHtunnelPort<|||>3<|||>3307
+Servers\coba\SSL_Active<|||>3<|||>0
+Servers\coba\SSL_Key<|||>1<|||>
+Servers\coba\SSL_Cert<|||>1<|||>
+Servers\coba\SSL_CA<|||>1<|||>
+Servers\coba\SSL_Cipher<|||>1<|||>
+Servers\coba\SSL_Verification<|||>3<|||>2
+Servers\coba\IgnoreDatabasePattern<|||>1<|||>
+Servers\coba\LogFileDdl<|||>3<|||>0
+Servers\coba\LogFileDml<|||>3<|||>0
+Servers\coba\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\coba\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\coba\ConnectCount<|||>3<|||>3
+Servers\coba\ServerVersion<|||>3<|||>100432
+Servers\coba\LastConnect<|||>1<|||>2026-04-15 11:03:55
+Servers\coba\lastUsedDB<|||>1<|||>basdat
+Servers\coba\QueryHistory\1<|||>1<|||>2026-04-15 11:01:00||0|CREATE DATABASE basdat; 
+Servers\coba\QueryHistory\2<|||>1<|||>2026-04-15 11:14:10|basdat|16|USE basdat;
+Servers\coba\QueryHistory\3<|||>1<|||>2026-04-15 11:21:23|basdat|78|CREATE TABLE mhs(<{{{><}}}>nrp int(10) PRIMARY KEY,<{{{><}}}>nama VARCHAR(100),<{{{><}}}>alamat TEXT,<{{{><}}}>jenis_kelamin CHAR(1) CHECK (jenis_kelamin='L' OR jenis_kelamin='p')<{{{><}}}>);
+Servers\coba\QueryHistory\4<|||>1<|||>2026-04-15 11:29:05|basdat|32|DESC mhs; #untuk melihat struktur tabel mhs
+Servers\coba\QueryHistory\5<|||>1<|||>2026-04-15 11:34:31|basdat|15|ALTER TABLE mhs ADD COLUMN telp INT(12);
+Servers\coba\QueryHistory\6<|||>1<|||>2026-04-15 11:44:26|basdat|78|ALTER TABLE mhs MODIFY COLUMN telp VARCHAR(12); #untuk merubah tipe data<{{{><}}}>ALTER TABLE mhs CHANGE COLUMN telp telpon VARCHAR(12); #untuk ubah nama kolom
+Servers\coba\QueryHistory\8<|||>1<|||>2026-04-15 11:57:53|basdat|32|CREATE TABLE mhsa(<{{{><}}}>nrp int(10),<{{{><}}}>nama VARCHAR(100)NOT null,<{{{><}}}>alamat TEXT,<{{{><}}}>jenis_kelamin CHAR(1),<{{{><}}}>CONSTRAINT pk_mhs PRIMARY KEY(nrp),<{{{><}}}>CONSTRAINT ch_jk CHECK (jenis_kelamin='L' OR jenis_kelamin='p')<{{{><}}}>);
+Servers\coba\QueryHistory\7<|||>1<|||>2026-04-15 12:09:34|basdat|32|DESC mhs;
+Servers\coba\QueryHistory\9<|||>1<|||>2026-04-15 12:10:34|basdat|31|DROP TABLE mhs;
+Servers\coba\QueryHistory\10<|||>1<|||>2026-04-15 12:11:28|basdat|32|CREATE TABLE mhs(<{{{><}}}>nrp int(10) PRIMARY KEY,<{{{><}}}>nama VARCHAR(100)NOT null,<{{{><}}}>alamat TEXT,<{{{><}}}>jenis_kelamin CHAR(1) CHECK (jenis_kelamin='L' OR jenis_kelamin='p')<{{{><}}}>);
+Servers\coba\QueryHistory\11<|||>1<|||>2026-04-15 12:12:18|basdat|15|CREATE TABLE mhse(<{{{><}}}>nrp int(10) PRIMARY KEY,<{{{><}}}>nama VARCHAR(100)NOT null,<{{{><}}}>alamat TEXT,<{{{><}}}>jenis_kelamin CHAR(1) CHECK (jenis_kelamin='L' OR jenis_kelamin='p')<{{{><}}}>);
+Servers\coba\QueryHistory\12<|||>1<|||>2026-04-15 12:12:45|basdat|31|DESC mhse; 
+Servers\login\SessionCreated<|||>1<|||>2025-11-24 14:16:19
+Servers\login\Host<|||>1<|||>127.0.0.1
+Servers\login\WindowsAuth<|||>3<|||>0
+Servers\login\CleartextPluginEnabled<|||>3<|||>0
+Servers\login\User<|||>1<|||>root
+Servers\login\Password<|||>1<|||>4
+Servers\login\LoginPrompt<|||>3<|||>0
+Servers\login\Port<|||>1<|||>3306
+Servers\login\NetType<|||>3<|||>0
+Servers\login\Compressed<|||>3<|||>0
+Servers\login\LocalTimeZone<|||>3<|||>0
+Servers\login\QueryTimeout<|||>3<|||>30
+Servers\login\KeepAlive<|||>3<|||>20
+Servers\login\FullTableStatus<|||>3<|||>1
+Servers\login\Databases<|||>1<|||>
+Servers\login\Library<|||>1<|||>libmariadb.dll
+Servers\login\Comment<|||>1<|||>
+Servers\login\StartupScriptFilename<|||>1<|||>
+Servers\login\TreeBackground<|||>3<|||>536870911
+Servers\login\SSHtunnelActive<|||>3<|||>0
+Servers\login\SshExecutable<|||>1<|||>
+Servers\login\SSHtunnelHost<|||>1<|||>
+Servers\login\SSHtunnelHostPort<|||>3<|||>22
+Servers\login\SSHtunnelUser<|||>1<|||>
+Servers\login\SSHtunnelPassword<|||>1<|||>9
+Servers\login\SSHtunnelTimeout<|||>3<|||>4
+Servers\login\SSHtunnelPrivateKey<|||>1<|||>
+Servers\login\SSHtunnelPort<|||>3<|||>3307
+Servers\login\SSL_Active<|||>3<|||>0
+Servers\login\SSL_Key<|||>1<|||>
+Servers\login\SSL_Cert<|||>1<|||>
+Servers\login\SSL_CA<|||>1<|||>
+Servers\login\SSL_Cipher<|||>1<|||>
+Servers\login\SSL_Verification<|||>3<|||>2
+Servers\login\IgnoreDatabasePattern<|||>1<|||>
+Servers\login\LogFileDdl<|||>3<|||>0
+Servers\login\LogFileDml<|||>3<|||>0
+Servers\login\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\login\RefusedCount<|||>3<|||>2
+Servers\login\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\login\ConnectCount<|||>3<|||>3
+Servers\login\ServerVersion<|||>3<|||>100432
+Servers\login\LastConnect<|||>1<|||>2026-04-15 10:57:53
+Servers\login\lastUsedDB<|||>1<|||>login
+Servers\login\QueryHistory\1<|||>1<|||>2025-11-24 14:29:04|login|94|<{{{><}}}>CREATE TABLE users (<{{{><}}}>    id INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    username VARCHAR(50) UNIQUE,<{{{><}}}>    password VARCHAR(255)<{{{><}}}>);
+Servers\trust\SessionCreated<|||>1<|||>2026-11-17 10:59:11
+Servers\trust\Host<|||>1<|||>127.0.0.1
+Servers\trust\WindowsAuth<|||>3<|||>0
+Servers\trust\CleartextPluginEnabled<|||>3<|||>0
+Servers\trust\User<|||>1<|||>root
+Servers\trust\Password<|||>1<|||>5
+Servers\trust\LoginPrompt<|||>3<|||>0
+Servers\trust\Port<|||>1<|||>3306
+Servers\trust\NetType<|||>3<|||>0
+Servers\trust\Compressed<|||>3<|||>0
+Servers\trust\LocalTimeZone<|||>3<|||>0
+Servers\trust\QueryTimeout<|||>3<|||>30
+Servers\trust\KeepAlive<|||>3<|||>20
+Servers\trust\FullTableStatus<|||>3<|||>1
+Servers\trust\Databases<|||>1<|||>
+Servers\trust\Library<|||>1<|||>libmariadb.dll
+Servers\trust\Comment<|||>1<|||>
+Servers\trust\StartupScriptFilename<|||>1<|||>
+Servers\trust\TreeBackground<|||>3<|||>536870911
+Servers\trust\SSHtunnelActive<|||>3<|||>0
+Servers\trust\SshExecutable<|||>1<|||>
+Servers\trust\SSHtunnelHost<|||>1<|||>
+Servers\trust\SSHtunnelHostPort<|||>3<|||>22
+Servers\trust\SSHtunnelUser<|||>1<|||>
+Servers\trust\SSHtunnelPassword<|||>1<|||>3
+Servers\trust\SSHtunnelTimeout<|||>3<|||>4
+Servers\trust\SSHtunnelPrivateKey<|||>1<|||>
+Servers\trust\SSHtunnelPort<|||>3<|||>3307
+Servers\trust\SSL_Active<|||>3<|||>0
+Servers\trust\SSL_Key<|||>1<|||>
+Servers\trust\SSL_Cert<|||>1<|||>
+Servers\trust\SSL_CA<|||>1<|||>
+Servers\trust\SSL_Cipher<|||>1<|||>
+Servers\trust\SSL_Verification<|||>3<|||>2
+Servers\trust\IgnoreDatabasePattern<|||>1<|||>
+Servers\trust\LogFileDdl<|||>3<|||>0
+Servers\trust\LogFileDml<|||>3<|||>0
+Servers\trust\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\trust\RefusedCount<|||>3<|||>1
+Servers\trust\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\trust\ConnectCount<|||>3<|||>1
+Servers\trust\ServerVersion<|||>3<|||>100432
+Servers\trust\LastConnect<|||>1<|||>2026-11-17 11:02:40
+Servers\trust\lastUsedDB<|||>1<|||>trustguard
+Servers\trustguard\SessionCreated<|||>1<|||>2026-11-17 10:44:39
+Servers\trustguard\Host<|||>1<|||>127.0.0.1
+Servers\trustguard\WindowsAuth<|||>3<|||>0
+Servers\trustguard\CleartextPluginEnabled<|||>3<|||>0
+Servers\trustguard\User<|||>1<|||>root
+Servers\trustguard\Password<|||>1<|||>6
+Servers\trustguard\LoginPrompt<|||>3<|||>0
+Servers\trustguard\Port<|||>1<|||>3306
+Servers\trustguard\NetType<|||>3<|||>4
+Servers\trustguard\Compressed<|||>3<|||>0
+Servers\trustguard\LocalTimeZone<|||>3<|||>0
+Servers\trustguard\QueryTimeout<|||>3<|||>30
+Servers\trustguard\KeepAlive<|||>3<|||>20
+Servers\trustguard\FullTableStatus<|||>3<|||>1
+Servers\trustguard\Databases<|||>1<|||>
+Servers\trustguard\Library<|||>1<|||>SQLOLEDB
+Servers\trustguard\Comment<|||>1<|||>
+Servers\trustguard\StartupScriptFilename<|||>1<|||>
+Servers\trustguard\TreeBackground<|||>3<|||>536870911
+Servers\trustguard\SSHtunnelActive<|||>3<|||>0
+Servers\trustguard\SshExecutable<|||>1<|||>
+Servers\trustguard\SSHtunnelHost<|||>1<|||>
+Servers\trustguard\SSHtunnelHostPort<|||>3<|||>22
+Servers\trustguard\SSHtunnelUser<|||>1<|||>
+Servers\trustguard\SSHtunnelPassword<|||>1<|||>4
+Servers\trustguard\SSHtunnelTimeout<|||>3<|||>4
+Servers\trustguard\SSHtunnelPrivateKey<|||>1<|||>
+Servers\trustguard\SSHtunnelPort<|||>3<|||>3307
+Servers\trustguard\SSL_Active<|||>3<|||>0
+Servers\trustguard\SSL_Key<|||>1<|||>
+Servers\trustguard\SSL_Cert<|||>1<|||>
+Servers\trustguard\SSL_CA<|||>1<|||>
+Servers\trustguard\SSL_Cipher<|||>1<|||>
+Servers\trustguard\SSL_Verification<|||>3<|||>2
+Servers\trustguard\IgnoreDatabasePattern<|||>1<|||>
+Servers\trustguard\LogFileDdl<|||>3<|||>0
+Servers\trustguard\LogFileDml<|||>3<|||>0
+Servers\trustguard\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\trustguard\RefusedCount<|||>3<|||>1
+Servers\tugas basdat\SessionCreated<|||>1<|||>2026-04-15 13:02:35
+Servers\tugas basdat\Host<|||>1<|||>127.0.0.1
+Servers\tugas basdat\WindowsAuth<|||>3<|||>0
+Servers\tugas basdat\CleartextPluginEnabled<|||>3<|||>0
+Servers\tugas basdat\User<|||>1<|||>root
+Servers\tugas basdat\Password<|||>1<|||>6
+Servers\tugas basdat\LoginPrompt<|||>3<|||>0
+Servers\tugas basdat\Port<|||>1<|||>3306
+Servers\tugas basdat\NetType<|||>3<|||>0
+Servers\tugas basdat\Compressed<|||>3<|||>0
+Servers\tugas basdat\LocalTimeZone<|||>3<|||>0
+Servers\tugas basdat\QueryTimeout<|||>3<|||>30
+Servers\tugas basdat\KeepAlive<|||>3<|||>20
+Servers\tugas basdat\FullTableStatus<|||>3<|||>1
+Servers\tugas basdat\Databases<|||>1<|||>
+Servers\tugas basdat\Library<|||>1<|||>libmariadb.dll
+Servers\tugas basdat\Comment<|||>1<|||>
+Servers\tugas basdat\StartupScriptFilename<|||>1<|||>
+Servers\tugas basdat\TreeBackground<|||>3<|||>536870911
+Servers\tugas basdat\SSHtunnelActive<|||>3<|||>0
+Servers\tugas basdat\SshExecutable<|||>1<|||>
+Servers\tugas basdat\SSHtunnelHost<|||>1<|||>
+Servers\tugas basdat\SSHtunnelHostPort<|||>3<|||>22
+Servers\tugas basdat\SSHtunnelUser<|||>1<|||>
+Servers\tugas basdat\SSHtunnelPassword<|||>1<|||>7
+Servers\tugas basdat\SSHtunnelTimeout<|||>3<|||>4
+Servers\tugas basdat\SSHtunnelPrivateKey<|||>1<|||>
+Servers\tugas basdat\SSHtunnelPort<|||>3<|||>3307
+Servers\tugas basdat\SSL_Active<|||>3<|||>0
+Servers\tugas basdat\SSL_Key<|||>1<|||>
+Servers\tugas basdat\SSL_Cert<|||>1<|||>
+Servers\tugas basdat\SSL_CA<|||>1<|||>
+Servers\tugas basdat\SSL_Cipher<|||>1<|||>
+Servers\tugas basdat\SSL_Verification<|||>3<|||>2
+Servers\tugas basdat\IgnoreDatabasePattern<|||>1<|||>
+Servers\tugas basdat\LogFileDdl<|||>3<|||>0
+Servers\tugas basdat\LogFileDml<|||>3<|||>0
+Servers\tugas basdat\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\tugas basdat\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\tugas basdat\ConnectCount<|||>3<|||>3
+Servers\tugas basdat\ServerVersion<|||>3<|||>100432
+Servers\tugas basdat\LastConnect<|||>1<|||>2026-04-22 10:58:53
+Servers\tugas basdat\lastUsedDB<|||>1<|||>tugas2
+Servers\tugas basdat\QueryHistory\1<|||>1<|||>2026-04-15 13:03:35||0|CREATE DATABASE tugas_basdat;<{{{><}}}>
+Servers\tugas basdat\QueryHistory\2<|||>1<|||>2026-04-22 11:07:14|tugas|16|CREATE TABLE mahasiswa (<{{{><}}}>    nrp INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    nama VARCHAR(100) NOT NULL,<{{{><}}}>    jurusan VARCHAR(100) NOT NULL,<{{{><}}}>    jk ENUM('L','P') NOT NULL<{{{><}}}>);
+Servers\tugas basdat\QueryHistory\4<|||>1<|||>2026-04-22 11:07:56|tugas|0|INSERT INTO mahasiswa  VALUES <{{{><}}}>	(2501001,'Beni Agustian','Informatika','L'),<{{{><}}}>	(2502001,'Supriyano','Elektro','L'),<{{{><}}}>	(2401001,'Dinda','Informatika','P'),<{{{><}}}>	(2501002,'Gigih Laksono','Informatika','L');
+Servers\tugas basdat\QueryHistory\3<|||>1<|||>2026-04-22 11:09:35|tugas|0|SELECT * FROM mahasiswa;
+Servers\tugas basdat\QueryHistory\6<|||>1<|||>2026-04-22 11:12:48|tugas2|31|CREATE TABLE dosen (<{{{><}}}>    nik INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    nama VARCHAR(100) NOT NULL,<{{{><}}}>    departemen VARCHAR(100) NOT NULL<{{{><}}}>);<{{{><}}}><{{{><}}}>INSERT INTO dosen  VALUES <{{{><}}}>(1245,'Andy Prianto','Informatika'),<{{{><}}}>(1247,'Cici Ekawatu','Elektro'),<{{{><}}}>(1246,'Apriliawati','Elektro'),<{{{><}}}>(1287,'Candra Hendra','Informatika');
+Servers\tugas basdat\QueryHistory\7<|||>1<|||>2026-04-22 11:14:11|tugas2|31|CREATE TABLE dosen (<{{{><}}}>    nik INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>    nama VARCHAR(100) NOT NULL,<{{{><}}}>    departemen VARCHAR(100) NOT NULL<{{{><}}}>);<{{{><}}}><{{{><}}}>INSERT INTO dosen  VALUES <{{{><}}}>(1245,'Andy Prianto','Informatika'),<{{{><}}}>(1247,'Cici Ekawatu','Elektro'),<{{{><}}}>(1246,'Apriliawati','Elektro'),<{{{><}}}>(1287,'Candra Hendra','Informatika');<{{{><}}}>
+Servers\tugas basdat\QueryHistory\8<|||>1<|||>2026-04-22 11:14:27|tugas2|0|SELECT * FROM dosen;
+Servers\tugas week2\SessionCreated<|||>1<|||>2026-04-22 11:30:10
+Servers\tugas week2\Host<|||>1<|||>127.0.0.1
+Servers\tugas week2\WindowsAuth<|||>3<|||>0
+Servers\tugas week2\CleartextPluginEnabled<|||>3<|||>0
+Servers\tugas week2\User<|||>1<|||>root
+Servers\tugas week2\Password<|||>1<|||>2
+Servers\tugas week2\LoginPrompt<|||>3<|||>0
+Servers\tugas week2\Port<|||>1<|||>3306
+Servers\tugas week2\NetType<|||>3<|||>0
+Servers\tugas week2\Compressed<|||>3<|||>0
+Servers\tugas week2\LocalTimeZone<|||>3<|||>0
+Servers\tugas week2\QueryTimeout<|||>3<|||>30
+Servers\tugas week2\KeepAlive<|||>3<|||>20
+Servers\tugas week2\FullTableStatus<|||>3<|||>1
+Servers\tugas week2\Databases<|||>1<|||>
+Servers\tugas week2\Library<|||>1<|||>libmariadb.dll
+Servers\tugas week2\Comment<|||>1<|||>
+Servers\tugas week2\StartupScriptFilename<|||>1<|||>
+Servers\tugas week2\TreeBackground<|||>3<|||>536870911
+Servers\tugas week2\SSHtunnelActive<|||>3<|||>0
+Servers\tugas week2\SshExecutable<|||>1<|||>
+Servers\tugas week2\SSHtunnelHost<|||>1<|||>
+Servers\tugas week2\SSHtunnelHostPort<|||>3<|||>22
+Servers\tugas week2\SSHtunnelUser<|||>1<|||>
+Servers\tugas week2\SSHtunnelPassword<|||>1<|||>1
+Servers\tugas week2\SSHtunnelTimeout<|||>3<|||>4
+Servers\tugas week2\SSHtunnelPrivateKey<|||>1<|||>
+Servers\tugas week2\SSHtunnelPort<|||>3<|||>3307
+Servers\tugas week2\SSL_Active<|||>3<|||>0
+Servers\tugas week2\SSL_Key<|||>1<|||>
+Servers\tugas week2\SSL_Cert<|||>1<|||>
+Servers\tugas week2\SSL_CA<|||>1<|||>
+Servers\tugas week2\SSL_Cipher<|||>1<|||>
+Servers\tugas week2\SSL_Verification<|||>3<|||>2
+Servers\tugas week2\IgnoreDatabasePattern<|||>1<|||>
+Servers\tugas week2\LogFileDdl<|||>3<|||>0
+Servers\tugas week2\LogFileDml<|||>3<|||>0
+Servers\tugas week2\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\tugas week2\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\tugas week2\ConnectCount<|||>3<|||>2
+Servers\tugas week2\ServerVersion<|||>3<|||>100432
+Servers\tugas week2\LastConnect<|||>1<|||>2026-04-22 20:23:59
+Servers\tugas week2\lastUsedDB<|||>1<|||>basisdata
+Servers\tugas week2\QueryHistory\1<|||>1<|||>2026-04-22 11:31:05|tugasW2|16|CREATE DATABASE tugasW2;<{{{><}}}>USE tugasW2;
+Servers\tugas week2\QueryHistory\2<|||>1<|||>2026-04-22 11:35:26|tugasw2|0|SELECT * FROM mahasiswa;
+Servers\tugas week2\QueryHistory\3<|||>1<|||>2026-04-22 11:35:31|tugasw2|0|SELECT * FROM dosen;
+Servers\tugas week2\QueryHistory\4<|||>1<|||>2026-04-22 11:35:38|tugasw2|0|SELECT * FROM matakuliah;
+Servers\tugas week2\QueryHistory\5<|||>1<|||>2026-04-22 11:36:20|tugasw2|0|SELECT * FROM pengajaran;
+Servers\tugas week2\QueryHistory\6<|||>1<|||>2026-04-22 11:50:57|tugas_basdat|78|-- =====================<{{{><}}}>-- TABEL MAHASISWA<{{{><}}}>-- =====================<{{{><}}}>CREATE TABLE mahasiswa (<{{{><}}}>nrp INT PRIMARY KEY,<{{{><}}}>nama VARCHAR(100),<{{{><}}}>jurusan VARCHAR(100),<{{{><}}}>jk ENUM('L','P')<{{{><}}}>);<{{{><}}}><{{{><}}}>-- =====================<{{{><}}}>-- TABEL DOSEN<{{{><}}}>-- =====================<{{{><}}}>CREATE TABLE dosen (<{{{><}}}>nik INT PRIMARY KEY,<{{{><}}}>nama VARCHAR(100),<{{{><}}}>departemen VARCHAR(100)<{{{><}}}>);<{{{><}}}><{{{><}}}>-- =====================<{{{><}}}>-- TABEL MATA KULIAH<{{{><}}}>-- =====================<{{{><}}}>CREATE TABLE mata_kuliah (<{{{><}}}>kode_mk VARCHAR(10) PRIMARY KEY,<{{{><}}}>nama_mk VARCHAR(100),<{{{><}}}>sks INT<{{{><}}}>);<{{{><}}}><{{{><}}}>-- =====================<{{{><}}}>-- TABEL PENGAJARAN<{{{><}}}>-- =====================<{{{><}}}>CREATE TABLE pengajaran (<{{{><}}}>id INT AUTO_INCREMENT PRIMARY KEY,<{{{><}}}>nik INT,<{{{><}}}>kode_mk VARCHAR(10),<{{{><}}}>FOREIGN KEY (nik) REFERENCES dosen(nik),<{{{><}}}>FOREIGN KEY (kode_mk) REFERENCES mata_kuliah(kode_mk)<{{{><}}}>);<{{{><}}}>
+Servers\tugas week2\QueryHistory\7<|||>1<|||>2026-04-22 20:25:22|basisdata|47|SELECT * FROM mhs;
+Servers\tugasw3\SessionCreated<|||>1<|||>2026-04-29 10:53:38
+Servers\tugasw3\Host<|||>1<|||>127.0.0.1
+Servers\tugasw3\WindowsAuth<|||>3<|||>0
+Servers\tugasw3\CleartextPluginEnabled<|||>3<|||>0
+Servers\tugasw3\User<|||>1<|||>root
+Servers\tugasw3\Password<|||>1<|||>8
+Servers\tugasw3\LoginPrompt<|||>3<|||>0
+Servers\tugasw3\Port<|||>1<|||>3306
+Servers\tugasw3\NetType<|||>3<|||>0
+Servers\tugasw3\Compressed<|||>3<|||>0
+Servers\tugasw3\LocalTimeZone<|||>3<|||>0
+Servers\tugasw3\QueryTimeout<|||>3<|||>30
+Servers\tugasw3\KeepAlive<|||>3<|||>20
+Servers\tugasw3\FullTableStatus<|||>3<|||>1
+Servers\tugasw3\Databases<|||>1<|||>
+Servers\tugasw3\Library<|||>1<|||>libmariadb.dll
+Servers\tugasw3\Comment<|||>1<|||>
+Servers\tugasw3\StartupScriptFilename<|||>1<|||>
+Servers\tugasw3\TreeBackground<|||>3<|||>536870911
+Servers\tugasw3\SSHtunnelActive<|||>3<|||>0
+Servers\tugasw3\SshExecutable<|||>1<|||>
+Servers\tugasw3\SSHtunnelHost<|||>1<|||>
+Servers\tugasw3\SSHtunnelHostPort<|||>3<|||>22
+Servers\tugasw3\SSHtunnelUser<|||>1<|||>
+Servers\tugasw3\SSHtunnelPassword<|||>1<|||>2
+Servers\tugasw3\SSHtunnelTimeout<|||>3<|||>4
+Servers\tugasw3\SSHtunnelPrivateKey<|||>1<|||>
+Servers\tugasw3\SSHtunnelPort<|||>3<|||>3307
+Servers\tugasw3\SSL_Active<|||>3<|||>0
+Servers\tugasw3\SSL_Key<|||>1<|||>
+Servers\tugasw3\SSL_Cert<|||>1<|||>
+Servers\tugasw3\SSL_CA<|||>1<|||>
+Servers\tugasw3\SSL_Cipher<|||>1<|||>
+Servers\tugasw3\SSL_Verification<|||>3<|||>2
+Servers\tugasw3\IgnoreDatabasePattern<|||>1<|||>
+Servers\tugasw3\LogFileDdl<|||>3<|||>0
+Servers\tugasw3\LogFileDml<|||>3<|||>0
+Servers\tugasw3\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\tugasw3\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\tugasw3\ConnectCount<|||>3<|||>1
+Servers\tugasw3\ServerVersion<|||>3<|||>100432
+Servers\tugasw3\LastConnect<|||>1<|||>2026-04-29 10:53:48
+Servers\tugasw3\lastUsedDB<|||>1<|||>praktikumsql
+Servers\Unnamed\SessionCreated<|||>1<|||>2025-11-10 09:47:36
+Servers\Unnamed\Host<|||>1<|||>202.46.28.144
+Servers\Unnamed\WindowsAuth<|||>3<|||>0
+Servers\Unnamed\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed\User<|||>1<|||>pw
+Servers\Unnamed\Password<|||>1<|||>737A733
+Servers\Unnamed\LoginPrompt<|||>3<|||>0
+Servers\Unnamed\Port<|||>1<|||>3306
+Servers\Unnamed\NetType<|||>3<|||>0
+Servers\Unnamed\Compressed<|||>3<|||>0
+Servers\Unnamed\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed\QueryTimeout<|||>3<|||>30
+Servers\Unnamed\KeepAlive<|||>3<|||>20
+Servers\Unnamed\FullTableStatus<|||>3<|||>1
+Servers\Unnamed\Databases<|||>1<|||>pw
+Servers\Unnamed\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed\Comment<|||>1<|||>
+Servers\Unnamed\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed\SSHtunnelActive<|||>3<|||>0
+Servers\Unnamed\SshExecutable<|||>1<|||>
+Servers\Unnamed\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed\SSHtunnelPassword<|||>1<|||>3
+Servers\Unnamed\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed\SSL_Active<|||>3<|||>0
+Servers\Unnamed\SSL_Key<|||>1<|||>
+Servers\Unnamed\SSL_Cert<|||>1<|||>
+Servers\Unnamed\SSL_CA<|||>1<|||>
+Servers\Unnamed\SSL_Cipher<|||>1<|||>
+Servers\Unnamed\SSL_Verification<|||>3<|||>2
+Servers\Unnamed\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed\LogFileDdl<|||>3<|||>0
+Servers\Unnamed\LogFileDml<|||>3<|||>0
+Servers\Unnamed\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed\ServerVersionFull<|||>1<|||>10.7.3-MariaDB-1:10.7.3+maria~focal-log - mariadb.org binary distribution
+Servers\Unnamed\ConnectCount<|||>3<|||>1
+Servers\Unnamed\ServerVersion<|||>3<|||>100703
+Servers\Unnamed\LastConnect<|||>1<|||>2025-11-10 09:49:55
+Servers\Unnamed\lastUsedDB<|||>1<|||>pw
+Servers\Unnamed-1\SessionCreated<|||>1<|||>2026-09-28 12:16:49
+Servers\Unnamed-1\Host<|||>1<|||>202.46.28.160
+Servers\Unnamed-1\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-1\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-1\User<|||>1<|||>5803025014
+Servers\Unnamed-1\Password<|||>1<|||>787F3D40383B383A3D38393C8
+Servers\Unnamed-1\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-1\Port<|||>1<|||>2003
+Servers\Unnamed-1\NetType<|||>3<|||>8
+Servers\Unnamed-1\Compressed<|||>3<|||>0
+Servers\Unnamed-1\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-1\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-1\KeepAlive<|||>3<|||>20
+Servers\Unnamed-1\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-1\Databases<|||>1<|||>w04_5803025014
+Servers\Unnamed-1\Library<|||>1<|||>libpq-17.dll
+Servers\Unnamed-1\Comment<|||>1<|||>
+Servers\Unnamed-1\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-1\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-1\SSHtunnelActive<|||>3<|||>0
+Servers\Unnamed-1\SshExecutable<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-1\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelPassword<|||>1<|||>4
+Servers\Unnamed-1\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-1\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-1\SSL_Active<|||>3<|||>0
+Servers\Unnamed-1\SSL_Key<|||>1<|||>
+Servers\Unnamed-1\SSL_Cert<|||>1<|||>
+Servers\Unnamed-1\SSL_CA<|||>1<|||>
+Servers\Unnamed-1\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-1\SSL_Verification<|||>3<|||>2
+Servers\Unnamed-1\IgnoreDatabasePattern<|||>1<|||>^pg_temp_\d
+Servers\Unnamed-1\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-1\LogFileDml<|||>3<|||>0
+Servers\Unnamed-1\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-1\ServerVersionFull<|||>1<|||>PostgreSQL 18.3 (Debian 18.3-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Servers\Unnamed-1\ConnectCount<|||>3<|||>1
+Servers\Unnamed-1\ServerVersion<|||>3<|||>180300
+Servers\Unnamed-1\LastConnect<|||>1<|||>2026-09-28 12:19:09
+Servers\Unnamed-1\lastUsedDB<|||>1<|||>public
+Servers\Unnamed-2\SessionCreated<|||>1<|||>2026-11-17 10:51:11
+Servers\Unnamed-2\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-2\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-2\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-2\User<|||>1<|||>root
+Servers\Unnamed-2\Password<|||>1<|||>4
+Servers\Unnamed-2\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-2\Port<|||>1<|||>3306
+Servers\Unnamed-2\NetType<|||>3<|||>0
+Servers\Unnamed-2\Compressed<|||>3<|||>0
+Servers\Unnamed-2\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-2\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-2\KeepAlive<|||>3<|||>20
+Servers\Unnamed-2\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-2\Databases<|||>1<|||>
+Servers\Unnamed-2\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-2\Comment<|||>1<|||>
+Servers\Unnamed-2\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-2\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-2\SSHtunnelActive<|||>3<|||>0
+Servers\Unnamed-2\SshExecutable<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-2\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelPassword<|||>1<|||>6
+Servers\Unnamed-2\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-2\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-2\SSL_Active<|||>3<|||>0
+Servers\Unnamed-2\SSL_Key<|||>1<|||>
+Servers\Unnamed-2\SSL_Cert<|||>1<|||>
+Servers\Unnamed-2\SSL_CA<|||>1<|||>
+Servers\Unnamed-2\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-2\SSL_Verification<|||>3<|||>2
+Servers\Unnamed-2\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-2\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-2\LogFileDml<|||>3<|||>0
+Servers\Unnamed-2\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-2\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\Unnamed-2\ConnectCount<|||>3<|||>1
+Servers\Unnamed-2\ServerVersion<|||>3<|||>100432
+Servers\Unnamed-2\LastConnect<|||>1<|||>2026-11-17 10:51:44
+Servers\week\SessionCreated<|||>1<|||>2026-05-05 08:17:11
+Servers\week\Host<|||>1<|||>127.0.0.1
+Servers\week\WindowsAuth<|||>3<|||>0
+Servers\week\CleartextPluginEnabled<|||>3<|||>0
+Servers\week\User<|||>1<|||>root
+Servers\week\Password<|||>1<|||>3
+Servers\week\LoginPrompt<|||>3<|||>0
+Servers\week\Port<|||>1<|||>3306
+Servers\week\NetType<|||>3<|||>0
+Servers\week\Compressed<|||>3<|||>0
+Servers\week\LocalTimeZone<|||>3<|||>0
+Servers\week\QueryTimeout<|||>3<|||>30
+Servers\week\KeepAlive<|||>3<|||>20
+Servers\week\FullTableStatus<|||>3<|||>1
+Servers\week\Databases<|||>1<|||>
+Servers\week\Library<|||>1<|||>libmariadb.dll
+Servers\week\Comment<|||>1<|||>
+Servers\week\StartupScriptFilename<|||>1<|||>
+Servers\week\TreeBackground<|||>3<|||>536870911
+Servers\week\SSHtunnelActive<|||>3<|||>0
+Servers\week\SshExecutable<|||>1<|||>
+Servers\week\SSHtunnelHost<|||>1<|||>
+Servers\week\SSHtunnelHostPort<|||>3<|||>22
+Servers\week\SSHtunnelUser<|||>1<|||>
+Servers\week\SSHtunnelPassword<|||>1<|||>1
+Servers\week\SSHtunnelTimeout<|||>3<|||>4
+Servers\week\SSHtunnelPrivateKey<|||>1<|||>
+Servers\week\SSHtunnelPort<|||>3<|||>3307
+Servers\week\SSL_Active<|||>3<|||>0
+Servers\week\SSL_Key<|||>1<|||>
+Servers\week\SSL_Cert<|||>1<|||>
+Servers\week\SSL_CA<|||>1<|||>
+Servers\week\SSL_Cipher<|||>1<|||>
+Servers\week\SSL_Verification<|||>3<|||>2
+Servers\week\IgnoreDatabasePattern<|||>1<|||>
+Servers\week\LogFileDdl<|||>3<|||>0
+Servers\week\LogFileDml<|||>3<|||>0
+Servers\week\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\week\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\week\ConnectCount<|||>3<|||>1
+Servers\week\ServerVersion<|||>3<|||>100432
+Servers\week\LastConnect<|||>1<|||>2026-05-05 08:17:17
+Servers\week3\SessionCreated<|||>1<|||>2026-04-28 08:18:27
+Servers\week3\Host<|||>1<|||>127.0.0.1
+Servers\week3\WindowsAuth<|||>3<|||>0
+Servers\week3\CleartextPluginEnabled<|||>3<|||>0
+Servers\week3\User<|||>1<|||>root
+Servers\week3\Password<|||>1<|||>5
+Servers\week3\LoginPrompt<|||>3<|||>0
+Servers\week3\Port<|||>1<|||>3306
+Servers\week3\NetType<|||>3<|||>0
+Servers\week3\Compressed<|||>3<|||>0
+Servers\week3\LocalTimeZone<|||>3<|||>0
+Servers\week3\QueryTimeout<|||>3<|||>30
+Servers\week3\KeepAlive<|||>3<|||>20
+Servers\week3\FullTableStatus<|||>3<|||>1
+Servers\week3\Databases<|||>1<|||>
+Servers\week3\Library<|||>1<|||>libmariadb.dll
+Servers\week3\Comment<|||>1<|||>
+Servers\week3\StartupScriptFilename<|||>1<|||>
+Servers\week3\TreeBackground<|||>3<|||>536870911
+Servers\week3\SSHtunnelActive<|||>3<|||>0
+Servers\week3\SshExecutable<|||>1<|||>
+Servers\week3\SSHtunnelHost<|||>1<|||>
+Servers\week3\SSHtunnelHostPort<|||>3<|||>22
+Servers\week3\SSHtunnelUser<|||>1<|||>
+Servers\week3\SSHtunnelPassword<|||>1<|||>8
+Servers\week3\SSHtunnelTimeout<|||>3<|||>4
+Servers\week3\SSHtunnelPrivateKey<|||>1<|||>
+Servers\week3\SSHtunnelPort<|||>3<|||>3307
+Servers\week3\SSL_Active<|||>3<|||>0
+Servers\week3\SSL_Key<|||>1<|||>
+Servers\week3\SSL_Cert<|||>1<|||>
+Servers\week3\SSL_CA<|||>1<|||>
+Servers\week3\SSL_Cipher<|||>1<|||>
+Servers\week3\SSL_Verification<|||>3<|||>2
+Servers\week3\IgnoreDatabasePattern<|||>1<|||>
+Servers\week3\LogFileDdl<|||>3<|||>0
+Servers\week3\LogFileDml<|||>3<|||>0
+Servers\week3\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\week3\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\week3\ConnectCount<|||>3<|||>1
+Servers\week3\ServerVersion<|||>3<|||>100432
+Servers\week3\LastConnect<|||>1<|||>2026-04-28 08:18:44
+Servers\week3\lastUsedDB<|||>1<|||>week3
+Servers\week3\QueryHistory\1<|||>1<|||>2026-04-28 08:19:42|WEEK3|0|CREATE DATABASE WEEK3;<{{{><}}}>USE WEEK3;
+Servers\week3\QueryHistory\2<|||>1<|||>2026-04-28 08:34:34|week3|0|SELECT concat(upper(substring(NamaJenis,1,1))),LOWER(SUBSTRING(NamaJenis,2)), CONCAT('Rp' ,Harga) AS Harga<{{{><}}}>FROM jeniskamar;
+Servers\week3\QueryHistory\3<|||>1<|||>2026-04-28 08:36:29|week3|15|SELECT concat(upper(substring(NamaJenis,1,1)),LOWER(SUBSTRING(NamaJenis,2))), CONCAT('Rp' ,Harga) AS Harga<{{{><}}}>FROM jeniskamar;
+Servers\week3\QueryHistory\4<|||>1<|||>2026-04-28 08:43:44|week3|31|SELECT MAX(harga) AS "harga tertinggi", NamaJenis FROM jeniskamar;
+Servers\week4\SessionCreated<|||>1<|||>2026-05-05 08:17:41
+Servers\week4\Host<|||>1<|||>127.0.0.1
+Servers\week4\WindowsAuth<|||>3<|||>0
+Servers\week4\CleartextPluginEnabled<|||>3<|||>0
+Servers\week4\User<|||>1<|||>root
+Servers\week4\Password<|||>1<|||>6
+Servers\week4\LoginPrompt<|||>3<|||>0
+Servers\week4\Port<|||>1<|||>3306
+Servers\week4\NetType<|||>3<|||>0
+Servers\week4\Compressed<|||>3<|||>0
+Servers\week4\LocalTimeZone<|||>3<|||>0
+Servers\week4\QueryTimeout<|||>3<|||>30
+Servers\week4\KeepAlive<|||>3<|||>20
+Servers\week4\FullTableStatus<|||>3<|||>1
+Servers\week4\Databases<|||>1<|||>
+Servers\week4\Library<|||>1<|||>libmariadb.dll
+Servers\week4\Comment<|||>1<|||>
+Servers\week4\StartupScriptFilename<|||>1<|||>
+Servers\week4\TreeBackground<|||>3<|||>536870911
+Servers\week4\SSHtunnelActive<|||>3<|||>0
+Servers\week4\SshExecutable<|||>1<|||>
+Servers\week4\SSHtunnelHost<|||>1<|||>
+Servers\week4\SSHtunnelHostPort<|||>3<|||>22
+Servers\week4\SSHtunnelUser<|||>1<|||>
+Servers\week4\SSHtunnelPassword<|||>1<|||>4
+Servers\week4\SSHtunnelTimeout<|||>3<|||>4
+Servers\week4\SSHtunnelPrivateKey<|||>1<|||>
+Servers\week4\SSHtunnelPort<|||>3<|||>3307
+Servers\week4\SSL_Active<|||>3<|||>0
+Servers\week4\SSL_Key<|||>1<|||>
+Servers\week4\SSL_Cert<|||>1<|||>
+Servers\week4\SSL_CA<|||>1<|||>
+Servers\week4\SSL_Cipher<|||>1<|||>
+Servers\week4\SSL_Verification<|||>3<|||>2
+Servers\week4\IgnoreDatabasePattern<|||>1<|||>
+Servers\week4\LogFileDdl<|||>3<|||>0
+Servers\week4\LogFileDml<|||>3<|||>0
+Servers\week4\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\week4\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\week4\ConnectCount<|||>3<|||>2
+Servers\week4\ServerVersion<|||>3<|||>100432
+Servers\week4\LastConnect<|||>1<|||>2026-05-05 08:26:06
+Servers\week4\lastUsedDB<|||>1<|||>week4
+Servers\week4\QueryHistory\1<|||>1<|||>2026-05-05 08:18:56|WEEK4|15|CREATE DATABASE WEEK4;<{{{><}}}>USE WEEK4;
+Servers\week4\QueryHistory\3<|||>1<|||>2026-05-05 08:53:48|week4|0|SELECT C.NAMA, H.KODECIN<{{{><}}}>FROM hcheckin H, customer C
+Servers\week4\QueryHistory\2<|||>1<|||>2026-05-05 08:54:26|week4|0|SELECT C.NAMA, H.KODECIN<{{{><}}}>FROM hcheckin H, customer C<{{{><}}}>WHERe H.KodeCust=C.KodeCust;<{{{><}}}>
+Servers\week5\SessionCreated<|||>1<|||>2026-05-13 10:43:19
+Servers\week5\Host<|||>1<|||>127.0.0.1
+Servers\week5\WindowsAuth<|||>3<|||>0
+Servers\week5\CleartextPluginEnabled<|||>3<|||>0
+Servers\week5\User<|||>1<|||>root
+Servers\week5\Password<|||>1<|||>2
+Servers\week5\LoginPrompt<|||>3<|||>0
+Servers\week5\Port<|||>1<|||>3306
+Servers\week5\NetType<|||>3<|||>0
+Servers\week5\Compressed<|||>3<|||>0
+Servers\week5\LocalTimeZone<|||>3<|||>0
+Servers\week5\QueryTimeout<|||>3<|||>30
+Servers\week5\KeepAlive<|||>3<|||>20
+Servers\week5\FullTableStatus<|||>3<|||>1
+Servers\week5\Databases<|||>1<|||>
+Servers\week5\Library<|||>1<|||>libmariadb.dll
+Servers\week5\Comment<|||>1<|||>
+Servers\week5\StartupScriptFilename<|||>1<|||>
+Servers\week5\TreeBackground<|||>3<|||>536870911
+Servers\week5\SSHtunnelActive<|||>3<|||>0
+Servers\week5\SshExecutable<|||>1<|||>
+Servers\week5\SSHtunnelHost<|||>1<|||>
+Servers\week5\SSHtunnelHostPort<|||>3<|||>22
+Servers\week5\SSHtunnelUser<|||>1<|||>
+Servers\week5\SSHtunnelPassword<|||>1<|||>5
+Servers\week5\SSHtunnelTimeout<|||>3<|||>4
+Servers\week5\SSHtunnelPrivateKey<|||>1<|||>
+Servers\week5\SSHtunnelPort<|||>3<|||>3307
+Servers\week5\SSL_Active<|||>3<|||>0
+Servers\week5\SSL_Key<|||>1<|||>
+Servers\week5\SSL_Cert<|||>1<|||>
+Servers\week5\SSL_CA<|||>1<|||>
+Servers\week5\SSL_Cipher<|||>1<|||>
+Servers\week5\SSL_Verification<|||>3<|||>2
+Servers\week5\IgnoreDatabasePattern<|||>1<|||>
+Servers\week5\LogFileDdl<|||>3<|||>0
+Servers\week5\LogFileDml<|||>3<|||>0
+Servers\week5\LogFilePath<|||>1<|||>C:\Users\Alex\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\week5\RefusedCount<|||>3<|||>2
+Servers\week5\ServerVersionFull<|||>1<|||>10.4.32-MariaDB - mariadb.org binary distribution
+Servers\week5\ConnectCount<|||>3<|||>2
+Servers\week5\ServerVersion<|||>3<|||>100432
+Servers\week5\LastConnect<|||>1<|||>2026-11-17 10:44:07
+Servers\week5\lastUsedDB<|||>1<|||>
